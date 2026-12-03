@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260" fill="none">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="920" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <radialGradient id="glowWarmL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 50) rotate(28) scale(360 200)">
+      <stop offset="0%" stop-color="#FF5C1A" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#FF5C1A" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#FF5C1A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowCoolL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(810 90) rotate(145) scale(320 200)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.12" />
+      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="badgeGradL" x1="40" y1="76" x2="92" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B2B" />
+      <stop offset="100%" stop-color="#EA4C10" />
+    </linearGradient>
+    <pattern id="dotGridL" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#64748B" fill-opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <!-- Base Container -->
+  <rect x="1" y="1" width="918" height="258" rx="18" fill="url(#bgLight)" stroke="#CBD5E1" stroke-width="1.2" />
+  <rect x="1" y="1" width="918" height="258" rx="18" fill="url(#dotGridL)" />
+  <rect x="1" y="1" width="918" height="258" rx="18" fill="url(#glowWarmL)" />
+  <rect x="1" y="1" width="918" height="258" rx="18" fill="url(#glowCoolL)" />
+
+  <!-- Top Eyebrow Pill & Domain Pill -->
+  <rect x="40" y="30" width="246" height="24" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <circle cx="55" cy="42" r="3" fill="#059669" />
+  <text x="66" y="45.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.8" fill="#334155">VIETNAM · AGE 16 · SYSTEMS &amp; WEB</text>
+
+  <rect x="728" y="30" width="152" height="24" rx="12" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1" />
+  <text x="804" y="45.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#C2410C">motlysuana.org ↗</text>
+
+  <!-- Hero Emblem (Acoustic Bars) -->
+  <rect x="40" y="76" width="52" height="52" rx="14" fill="url(#badgeGradL)" />
+  <rect x="51" y="97" width="3.5" height="10" rx="1.75" fill="#FFFFFF" fill-opacity="0.90" />
+  <rect x="57.5" y="92" width="3.5" height="20" rx="1.75" fill="#FFFFFF" />
+  <rect x="64" y="88" width="3.5" height="28" rx="1.75" fill="#FFFFFF" />
+  <rect x="70.5" y="94" width="3.5" height="16" rx="1.75" fill="#FFFFFF" fill-opacity="0.92" />
+  <rect x="77" y="98" width="3.5" height="8" rx="1.75" fill="#FFFFFF" fill-opacity="0.85" />
+
+  <!-- Display Name & Tagline -->
+  <text x="108" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8" fill="#0F172A">Motlysuana</text>
+  <text x="316" y="101" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="500" fill="#64748B">@motly-suana</text>
+  <text x="108" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#475569">Native Rust desktop apps, pure Go APIs &amp; streaming browser tooling.</text>
+
+  <!-- Right Minimal Waveform / Architecture Accent -->
+  <g opacity="0.85">
+    <rect x="760" y="82" width="120" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <line x1="774" y1="96" x2="826" y2="96" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round" />
+    <line x1="774" y1="105" x2="862" y2="105" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.80" />
+    <line x1="774" y1="114" x2="844" y2="114" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.80" />
+  </g>
+
+  <!-- Bottom 3 Telemetry / Project Cards -->
+  <!-- Card 1 -->
+  <rect x="40" y="160" width="270" height="66" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <circle cx="58" cy="184" r="4" fill="#EA580C" />
+  <text x="70" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">5.2 MB Idle · 35.2 MB Play</text>
+  <text x="54" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#475569">MotlySCL · Rust + egui + OpenGL</text>
+
+  <!-- Card 2 -->
+  <rect x="325" y="160" width="270" height="66" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <circle cx="343" cy="184" r="4" fill="#0284C7" />
+  <text x="355" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">OAuth 2.1 PKCE · Pure Go</text>
+  <text x="339" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#475569">motly-auth-api · net/http + Redis</text>
+
+  <!-- Card 3 -->
+  <rect x="610" y="160" width="270" height="66" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <circle cx="628" cy="184" r="4" fill="#4F46E5" />
+  <text x="640" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Streaming Wave v5.0</text>
+  <text x="624" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#475569">native-page-translator · 16+ AI</text>
+</svg>
