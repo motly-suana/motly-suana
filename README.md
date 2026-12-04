@@ -95,7 +95,7 @@ browser performance & ai pipelines<br>
       <sub>Pure Go OAuth 2.1 (PKCE) & API gateway · <a href="https://motlysuana.org">motlysuana.org</a></sub><br /><br />
       <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=go%20%7C%20oauth2%20%7C%20redis&labelColor=0ea5e9&color=111827" alt="focus go oauth2 redis" /><br />
       <img src="https://img.shields.io/github/stars/motly-suana/motly-auth-api?style=flat-square&label=stars&color=f59e0b" alt="motly-auth-api stars" />
-      <img src="https://img.shields.io/static/v1?style=flat-square&label=runtime&message=Go%201.24%2B&color=0284c7" alt="Go 1.24+" />
+      <img src="https://img.shields.io/static/v1?style=flat-square&label=runtime&message=Go%201.22%2B&color=0284c7" alt="Go 1.22+" />
       <img src="https://img.shields.io/github/license/motly-suana/motly-auth-api?style=flat-square&color=5B62E8" alt="motly-auth-api license" />
     </td>
   </tr>
