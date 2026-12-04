@@ -33,9 +33,9 @@
 
 desktop systems & audio<br>
 ﹂**Building [MotlySCL](https://github.com/motly-suana/MotlySCL)**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂pure Native Rust SoundCloud client for Windows (`winit`, `glutin`, `egui` OpenGL `glow`, `rodio`, `symphonia`)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂pure Native Rust SoundCloud client for Windows &amp; Linux (`winit`, `glutin`, `egui` OpenGL `glow`, `rodio`, `symphonia`)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂measured on Windows 11 Pro: **5.2 MB** idle tray RAM · **< 80 MB** open window (`35–78 MB` playback)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂single `10.07 MiB` portable MSVC `.exe` with Liquid Glass UI, 10-band RBJ EQ, DPAPI storage &amp; AES-128 HLS
+&nbsp;&nbsp;&nbsp;&nbsp;﹂portable Windows MSVC `.exe` &amp; Linux `x86_64` AppImage with Liquid Glass UI, 10-band RBJ EQ, DPAPI / Secret Service &amp; AES-128 HLS
 
 high-concurrency infrastructure<br>
 ﹂**Running [motly-auth-api](https://github.com/motly-suana/motly-auth-api) · [`motlysuana.org`](https://motlysuana.org)**<br>
@@ -84,7 +84,7 @@ browser performance & ai pipelines<br>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/motly-suana/MotlySCL"><b>MotlySCL</b></a><br />
-      <sub>Pure Native Rust SoundCloud client for Windows · <a href="https://motlysuana.org">motlysuana.org</a></sub><br /><br />
+      <sub>Pure Native Rust SoundCloud client for Windows &amp; Linux · <a href="https://motlysuana.org">motlysuana.org</a></sub><br /><br />
       <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=rust%20%7C%20egui%20%7C%20audio&labelColor=FF5C1A&color=111827" alt="focus rust egui audio" /><br />
       <img src="https://img.shields.io/github/stars/motly-suana/MotlySCL?style=flat-square&label=stars&color=f59e0b" alt="MotlySCL stars" />
       <img src="https://img.shields.io/github/v/release/motly-suana/MotlySCL?style=flat-square&label=release&color=FF5C1A" alt="MotlySCL release" />
