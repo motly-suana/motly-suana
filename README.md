@@ -35,7 +35,7 @@ desktop systems & audio<br>
 ﹂**Building [MotlySCL](https://github.com/motly-suana/MotlySCL)**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂pure Native Rust SoundCloud client for Windows (`winit`, `glutin`, `egui` OpenGL `glow`, `rodio`, `symphonia`)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂measured on Windows 11 Pro: **5.2 MB** idle tray RAM · **35.2 MB** during active playback<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂single `~8 MB` portable `.exe` with Liquid Glass UI, 10-band RBJ EQ, Windows SMTC & AES-128 HLS
+&nbsp;&nbsp;&nbsp;&nbsp;﹂single `10.07 MiB` portable MSVC `.exe` with Liquid Glass UI, 10-band RBJ EQ, DPAPI storage &amp; AES-128 HLS
 
 high-concurrency infrastructure<br>
 ﹂**Running [motly-auth-api](https://github.com/motly-suana/motly-auth-api) · [`motlysuana.org`](https://motlysuana.org)**<br>
