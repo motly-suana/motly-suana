@@ -34,8 +34,8 @@
 desktop systems & audio<br>
 ﹂**Building [MotlySCL](https://github.com/motly-suana/MotlySCL)**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂pure Native Rust SoundCloud client for Windows &amp; Linux (`winit`, `glutin`, `egui` OpenGL `glow`, `rodio`, `symphonia`)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂measured on Windows 11 Pro: **5.2 MB** idle tray RAM · **< 80 MB** open window (`35–78 MB` playback)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂portable Windows MSVC `.exe` &amp; Linux `x86_64` AppImage with Liquid Glass UI, 10-band RBJ EQ, DPAPI / Secret Service &amp; AES-128 HLS
+&nbsp;&nbsp;&nbsp;&nbsp;﹂measured on Windows 11 Pro: **5.2 MB** idle tray RAM · **< 80 MB** open window (`35–78 MB` playback · on-demand CJK font loading)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂portable Windows MSVC `.exe` &amp; Linux `x86_64` AppImage with Discover charts, 6 themes (OLED Pitch Black), 10-band RBJ EQ + Speed/Pitch DSP, Synced Lyrics, Miniplayer, Playlist Importer, DPAPI / Secret Service &amp; AES-128 HLS
 
 high-concurrency infrastructure<br>
 ﹂**Running [motly-auth-api](https://github.com/motly-suana/motly-auth-api) · [`motlysuana.org`](https://motlysuana.org)**<br>
