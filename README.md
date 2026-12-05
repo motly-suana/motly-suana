@@ -34,7 +34,7 @@
 desktop systems & audio<br>
 ﹂**Building [MotlySCL](https://github.com/motly-suana/MotlySCL)**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂pure Native Rust SoundCloud client for Windows &amp; Linux (`winit`, `glutin`, `egui` OpenGL `glow`, `rodio`, `symphonia`)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;﹂measured on Windows 11 Pro: **5.2 MB** idle tray RAM · **< 80 MB** open window (`35–78 MB` playback · on-demand CJK font loading)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂measured on Windows 11 Pro: **2.0–8 MB** idle tray RAM · **< 90 MB** open window (`35–85 MB` playback · on-demand CJK font loading)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;﹂portable Windows MSVC `.exe` &amp; Linux `x86_64` AppImage with Discover charts, 6 themes (OLED Pitch Black), 10-band RBJ EQ + Speed/Pitch DSP, Synced Lyrics, Miniplayer, Playlist Importer, DPAPI / Secret Service &amp; AES-128 HLS
 
 high-concurrency infrastructure<br>
@@ -126,7 +126,7 @@ browser performance & ai pipelines<br>
 | **Systems & Native UI** | `Rust` · `winit` · `glutin` · `egui` (`glow`) · `rodio` · `symphonia` · Win32 / SMTC |
 | **Backend & Security** | `Go` (`net/http`) · OAuth 2.1 PKCE · AES-GCM · Upstash Redis · Docker / Fly.io |
 | **Browser & AI Pipelines** | `JavaScript` / `TypeScript` · Chrome MV3 · Shadow DOM · Two-phase DOM · 16+ AI APIs |
-| **Measured Footprint** | **5.2 MB** idle tray / **< 80 MB** open window (`35–78 MB` playback, `MotlySCL` vs ~300–500 MB Chromium wrappers) |
+| **Measured Footprint** | **2.0–8 MB** idle tray / **< 90 MB** open window (`35–85 MB` playback, `MotlySCL` vs ~300–500 MB Chromium wrappers) |
 | **Engineering Gates** | `cargo clippy -- -D warnings` · `go test -race` · `GPL-3.0` + `MIT` attribution |
 
 <br />
