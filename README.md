@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  Hi, I'm <b>Motlysuana</b> — 16, from Vietnam.<br />
-  I build lightweight desktop apps, Go backends, and browser tools that I actually use every day.
+  Hi, I'm <b>Motlysuana</b> — a 16-year-old developer from Vietnam.<br />
+  I build small, fast desktop apps, Go backends, and browser tools I use every day.
 </p>
 
 <p align="center">
@@ -22,29 +22,15 @@
 
 ---
 
-## What I'm Building
+### Projects
 
-### [MotlySCL](https://github.com/motly-suana/MotlySCL)
-A desktop SoundCloud player for **Windows, Linux, and macOS** written in Rust (`egui` + `rodio`), without Electron or WebView.
-
-- Uses roughly **~5 MB RAM** in the system tray and **under 90 MB** while playing.
-- Supports SoundCloud login (or guest listening), Discover charts, importing playlists from YouTube/Spotify/etc., synced lyrics, 10-band EQ, Google Cast / DLNA speakers, and Discord Rich Presence.
-- Current release: **[`v1.8.1`](https://github.com/motly-suana/MotlySCL/releases/latest)** (~10 MB binary).
-
-### [motly-auth-api](https://github.com/motly-suana/motly-auth-api)
-The small Go (`net/http`) server behind [`motlysuana.org`](https://motlysuana.org), written with only the Go standard library.
-
-- Handles SoundCloud OAuth sign-in and session token refresh for MotlySCL so app secrets never live inside the desktop binary.
-- Stores encrypted sessions on disk (or Redis) and serves the MotlySCL landing page and install scripts.
-
-### [native-page-translator](https://github.com/motly-suana/native-page-translator)
-A Chrome / Edge extension for translating web pages between English and Vietnamese.
-
-- Translates pages in place without breaking layouts, supports image OCR, and lets you ask quick questions about selected text using your own API keys.
+- **[MotlySCL](https://github.com/motly-suana/MotlySCL)** — A desktop SoundCloud player for Windows, Linux, and macOS written in Rust (`egui` + `rodio`), without Electron or WebView. Uses ~5 MB RAM in the system tray and under 90 MB while playing. Supports SoundCloud login or guest listening, Discover charts, playlist import (YouTube/Spotify/etc.), synced lyrics, 10-band EQ, Google Cast / DLNA, and Discord Rich Presence. ([`v1.8.1`](https://github.com/motly-suana/MotlySCL/releases/latest))
+- **[motly-auth-api](https://github.com/motly-suana/motly-auth-api)** — The Go (`net/http`) server behind [`motlysuana.org`](https://motlysuana.org), written using only the Go standard library. Handles SoundCloud OAuth sign-in, encrypted session storage, and token refresh so app secrets stay off the client.
+- **[native-page-translator](https://github.com/motly-suana/native-page-translator)** — A Chrome / Edge extension that translates web pages between English and Vietnamese in place, with image OCR and quick AI explanations using your own API keys.
 
 ---
 
-## MotlySCL Preview
+### Preview
 
 <table>
   <tr>
@@ -73,10 +59,8 @@ A Chrome / Edge extension for translating web pages between English and Vietname
 
 ---
 
-## Tools I Use
+### Tools
 
-| Area | Tools |
-| :--- | :--- |
-| **Desktop** | `Rust`, `egui`, `winit`, `rodio`, `symphonia` |
-| **Backend** | `Go` (`net/http`), `Docker`, `Linux` |
-| **Web & Extensions** | `JavaScript`, `TypeScript`, `HTML/CSS`, `Chrome MV3` |
+- **Desktop:** `Rust`, `egui`, `winit`, `rodio`, `symphonia`
+- **Backend:** `Go` (`net/http`), `Docker`, `Linux`
+- **Web & Extensions:** `JavaScript`, `TypeScript`, `HTML/CSS`, `Chrome MV3`
