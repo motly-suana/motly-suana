@@ -31,13 +31,13 @@
       <sub>Desktop SoundCloud player for Windows, Linux &amp; macOS written in Rust (~5 MB tray RAM, &lt;90 MB open). Includes Discover charts, playlist import, synced lyrics, 10-band EQ, Google Cast / DLNA &amp; Discord RPC.</sub><br /><br />
       <img src="https://flat.badgen.net/github/stars/motly-suana/MotlySCL?color=orange" alt="MotlySCL stars" />
       <img src="https://flat.badgen.net/github/release/motly-suana/MotlySCL?color=FF5C1A" alt="MotlySCL release" />
-      <img src="https://flat.badgen.net/github/license/motly-suana/MotlySCL?color=5B62E8" alt="MotlySCL license" />
+      <img src="https://flat.badgen.net/badge/license/GPL-3.0/5B62E8" alt="MotlySCL license" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/motly-suana/motly-auth-api"><b>motly-auth-api</b></a><br />
       <sub>Small Go (<code>net/http</code>, zero external deps) server behind <a href="https://motlysuana.org">motlysuana.org</a>. Handles SoundCloud OAuth sign-in, encrypted sessions, token refresh &amp; the embedded landing page.</sub><br /><br />
       <img src="https://flat.badgen.net/github/stars/motly-suana/motly-auth-api?color=orange" alt="motly-auth-api stars" />
-      <img src="https://flat.badgen.net/github/license/motly-suana/motly-auth-api?color=5B62E8" alt="motly-auth-api license" />
+      <img src="https://flat.badgen.net/badge/license/GPL-3.0/5B62E8" alt="motly-auth-api license" />
     </td>
   </tr>
   <tr>
