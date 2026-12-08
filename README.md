@@ -29,22 +29,23 @@
     <td width="50%" valign="top">
       <a href="https://github.com/motly-suana/MotlySCL"><b>MotlySCL</b></a><br />
       <sub>Desktop SoundCloud player for Windows, Linux &amp; macOS written in Rust (~5 MB tray RAM, &lt;90 MB open). Includes Discover charts, playlist import, synced lyrics, 10-band EQ, Google Cast / DLNA &amp; Discord RPC.</sub><br /><br />
-      <img src="https://img.shields.io/github/stars/motly-suana/MotlySCL?style=flat-square&label=stars&color=f59e0b" alt="MotlySCL stars" />
-      <img src="https://img.shields.io/github/license/motly-suana/MotlySCL?style=flat-square&color=5B62E8" alt="MotlySCL license" />
+      <img src="https://flat.badgen.net/github/stars/motly-suana/MotlySCL?color=orange" alt="MotlySCL stars" />
+      <img src="https://flat.badgen.net/github/release/motly-suana/MotlySCL?color=FF5C1A" alt="MotlySCL release" />
+      <img src="https://flat.badgen.net/github/license/motly-suana/MotlySCL?color=5B62E8" alt="MotlySCL license" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/motly-suana/motly-auth-api"><b>motly-auth-api</b></a><br />
       <sub>Small Go (<code>net/http</code>, zero external deps) server behind <a href="https://motlysuana.org">motlysuana.org</a>. Handles SoundCloud OAuth sign-in, encrypted sessions, token refresh &amp; the embedded landing page.</sub><br /><br />
-      <img src="https://img.shields.io/github/stars/motly-suana/motly-auth-api?style=flat-square&label=stars&color=f59e0b" alt="motly-auth-api stars" />
-      <img src="https://img.shields.io/github/license/motly-suana/motly-auth-api?style=flat-square&color=5B62E8" alt="motly-auth-api license" />
+      <img src="https://flat.badgen.net/github/stars/motly-suana/motly-auth-api?color=orange" alt="motly-auth-api stars" />
+      <img src="https://flat.badgen.net/github/license/motly-suana/motly-auth-api?color=5B62E8" alt="motly-auth-api license" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/motly-suana/native-page-translator"><b>native-page-translator</b></a><br />
       <sub>Chrome / Edge extension that translates web pages between English and Vietnamese in place, with image OCR and quick AI explanations using your own API keys.</sub><br /><br />
-      <img src="https://img.shields.io/github/stars/motly-suana/native-page-translator?style=flat-square&label=stars&color=f59e0b" alt="native-page-translator stars" />
-      <img src="https://img.shields.io/static/v1?style=flat-square&label=browser&message=Chrome%20%7C%20Edge&color=4f46e5" alt="Chrome Edge" />
+      <img src="https://flat.badgen.net/github/stars/motly-suana/native-page-translator?color=orange" alt="native-page-translator stars" />
+      <img src="https://flat.badgen.net/badge/browser/Chrome%20%7C%20Edge/4f46e5" alt="Chrome Edge" />
     </td>
     <td width="50%" valign="top">
       <a href="https://motlysuana.org"><b>motlysuana.org</b></a><br />
