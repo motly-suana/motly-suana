@@ -35,9 +35,9 @@
   <rect x="1" y="1" width="918" height="258" rx="18" fill="url(#glowCool)" />
 
   <!-- Top Eyebrow Pill & Domain Pill -->
-  <rect x="40" y="30" width="246" height="24" rx="12" fill="#171E2E" stroke="#2B354D" stroke-width="1" />
+  <rect x="40" y="30" width="218" height="24" rx="12" fill="#171E2E" stroke="#2B354D" stroke-width="1" />
   <circle cx="55" cy="42" r="3" fill="#10B981" />
-  <text x="66" y="45.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.8" fill="#CBD5E1">VIETNAM · AGE 16 · SYSTEMS &amp; WEB</text>
+  <text x="66" y="45.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.8" fill="#CBD5E1">VIETNAM · AGE 16 · RUST &amp; GO</text>
 
   <rect x="728" y="30" width="152" height="24" rx="12" fill="#1B161B" stroke="#FF5C1A" stroke-opacity="0.45" stroke-width="1" />
   <text x="804" y="45.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#FF8A5B">motlysuana.org ↗</text>
@@ -54,7 +54,7 @@
   <!-- Display Name & Tagline -->
   <text x="108" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Motlysuana</text>
   <text x="316" y="101" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="500" fill="#64748B">@motly-suana</text>
-  <text x="108" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#94A3B8">Native Rust desktop apps, pure Go APIs &amp; streaming browser tooling.</text>
+  <text x="108" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#94A3B8">Building lightweight desktop apps, Go backends, and browser tools.</text>
 
   <!-- Right Minimal Waveform / Architecture Accent -->
   <g opacity="0.65">
@@ -68,18 +68,18 @@
   <!-- Card 1 -->
   <rect x="40" y="160" width="270" height="66" rx="12" fill="url(#cardSurface)" stroke="#232D42" stroke-width="1" />
   <circle cx="58" cy="184" r="4" fill="#FF5C1A" />
-  <text x="70" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">5.2 MB Tray · &lt; 80 MB Open</text>
-  <text x="54" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#94A3B8">MotlySCL · Rust + egui + OpenGL</text>
+  <text x="70" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">MotlySCL</text>
+  <text x="54" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#94A3B8">SoundCloud desktop app · Rust</text>
 
   <!-- Card 2 -->
   <rect x="325" y="160" width="270" height="66" rx="12" fill="url(#cardSurface)" stroke="#232D42" stroke-width="1" />
   <circle cx="343" cy="184" r="4" fill="#38BDF8" />
-  <text x="355" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">OAuth 2.1 PKCE · Pure Go</text>
-  <text x="339" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#94A3B8">motly-auth-api · net/http + Redis</text>
+  <text x="355" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">motly-auth-api</text>
+  <text x="339" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#94A3B8">OAuth gateway &amp; web · Go</text>
 
   <!-- Card 3 -->
   <rect x="610" y="160" width="270" height="66" rx="12" fill="url(#cardSurface)" stroke="#232D42" stroke-width="1" />
   <circle cx="628" cy="184" r="4" fill="#818CF8" />
-  <text x="640" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Streaming Wave v5.0</text>
-  <text x="624" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#94A3B8">native-page-translator · 16+ AI</text>
+  <text x="640" y="188.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">native-page-translator</text>
+  <text x="624" y="210" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" fill="#94A3B8">EN/VI browser extension · JS</text>
 </svg>
